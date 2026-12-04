@@ -1,5 +1,5 @@
 /* Çevrimdışı çalışma: uygulama dosyaları önbelleğe alınır. */
-const V = 'yn-v6';
+const V = 'yn-v7';
 const SHELL = ['./', 'index.html', 'css/app.css', 'js/app.js', 'js/db.js', 'js/seed.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
 const RUNTIME_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com', 'cdn.jsdelivr.net', 'esm.sh', 'staticimgly.com'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(V).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });

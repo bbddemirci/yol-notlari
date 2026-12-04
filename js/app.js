@@ -3,7 +3,7 @@
 'use strict';
 
 // ---------- sabitler ----------
-const CATS = ['Gezi','Foto','Kafe','Alışveriş','Müze','Ulaşım','Konaklama'];
+const CATS = ['Gezi','Foto','Yemek','Kafe','Alışveriş','Müze','Ulaşım','Konaklama'];
 const PRIS = ['Plan','Opsiyonel'];
 const TKINDS = ['Ulaşım','Konaklama','Giriş','Diğer'];
 const TCOLOR = { 'Ulaşım':'#4A1C22','Konaklama':'#7E7552','Giriş':'#8C4A2F','Diğer':'#5E6B3C' };
