@@ -335,7 +335,7 @@ function screenMekanlar() {
       body += `<p class="group-title">${d === 'z' ? 'BİR GÜN…' : dayInfo(d).long}</p>` + groups[d].sort((a, b) => (a.order ?? 0) - (b.order ?? 0)).map(row).join('');
     });
   }
-  const cats = ['TÜMÜ','GEZİ','FOTO','KAFE','ALIŞVERİŞ','MÜZE','ULAŞIM'];
+  const cats = ['TÜMÜ','GEZİ','FOTO','YEMEK','KAFE','ALIŞVERİŞ','MÜZE','ULAŞIM'];
   return `
   <section class="head">
     <p class="kicker">KAYDEDİLENLER · ${cur('places').length} MEKAN</p>
