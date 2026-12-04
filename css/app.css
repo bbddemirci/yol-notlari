@@ -5,7 +5,7 @@
   --hand:'Beyza El Yazısı',Caveat,cursive;
   --tabbar:76px;
 }
-@font-face{font-family:'Beyza El Yazısı';src:local('Beyza El Yazısı'),local('Beyza El Yazisi'),local('BeyzaElYazisi-Regular');font-display:swap}
+@font-face{font-family:'Beyza El Yazısı';src:url('../fonts/BeyzaElYazisi-Bold.woff2') format('woff2'),url('../fonts/BeyzaElYazisi-Bold.ttf') format('truetype');font-weight:100 900;font-style:normal;font-display:swap}
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-tap-highlight-color:transparent}
 body{overscroll-behavior-y:none}
